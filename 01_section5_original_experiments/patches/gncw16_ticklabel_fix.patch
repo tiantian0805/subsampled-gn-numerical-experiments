@@ -1,0 +1,10 @@
+--- a/gncw16.m
++++ b/gncw16.m
+@@ -147,7 +147,7 @@
+ % 设置图形样式，坐标轴刻度字号为 12 号加粗
+ set(gca, 'XTickLabel', {'$A_1$', '$A_2$', '$A_3$'}, ...
+-         'XTickLabelInterpreter', 'latex', ...
++         'TickLabelInterpreter', 'latex', ...
+          'FontSize', 12, 'FontWeight', 'bold', 'TickDir', 'out');
+ 
+ % 标签和标题字号设置为 15 号加粗

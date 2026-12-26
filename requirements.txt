@@ -1,0 +1,6 @@
+# Python dependencies for 03_section4_7_error_analysis_reproducibility/checks
+# Original environment: Python 3.12, NumPy 2.3.5, SciPy 1.17.0, Matplotlib.
+# Run the checks with OPENBLAS_NUM_THREADS=1.
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.7

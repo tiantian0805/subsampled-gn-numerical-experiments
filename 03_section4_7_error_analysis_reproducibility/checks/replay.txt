@@ -1,0 +1,4 @@
+t 12 max abs discrepancy 4.440892098500626e-16
+t 24 max abs discrepancy 2.220446049250313e-16
+t 48 max abs discrepancy 2.220446049250313e-16
+t 63 max abs discrepancy 2.220446049250313e-16
